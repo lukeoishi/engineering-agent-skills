@@ -48,8 +48,7 @@ Single-skill bundles: `hardware-cad@engineering-agent-skills` / `agent-orchestra
 ## About
 
 I'm Luke Oishi. I was ranked #1 in my state in STEM, and I'm now studying
-Aeronautical Engineering at Imperial College London. Aerospace is where I want to
-end up.
+Aeronautical Engineering at Imperial College London.
 
 Engineering is the thing I care about. Agentic workflows are how I do it. I got into
 them early, and what struck me was that the obvious application, writing code
