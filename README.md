@@ -47,27 +47,19 @@ Single-skill bundles: `hardware-cad@engineering-agent-skills` / `agent-orchestra
 
 ## About
 
-I'm Luke Oishi. I was ranked #1 in my state in STEM, and I'm now studying
-Aeronautical Engineering at Imperial College London.
+I'm Luke Oishi. I was ranked #1 in my state in STEM and I'm now studying Aeronautical
+Engineering at Imperial College London, though the thing that shaped how I actually
+work sits outside any of that. I got into agentic workflows early, and what struck me
+straight away was that the obvious use, writing code faster, is the least interesting
+one. The leverage is in engineering. Drive the agents properly and a part goes from a
+measured reference to a verified STEP file to a photoreal render inside an afternoon.
 
-Engineering is the thing I care about. Agentic workflows are how I do it. I got into
-them early, and what struck me was that the obvious application, writing code
-faster, is the least interesting one. The leverage is in engineering. A part can go
-from a measured reference to a verified STEP file to a photoreal render inside an
-afternoon, but only if you drive the agents properly.
-
-Most people don't. They ask one agent one question and believe the answer. What I
-run is a pipeline: several agents working in parallel, each scoped to files the
-others cannot touch, with a gate at every stage where I open the artifact and check
-it myself. Agents are fast and confident, and they will hand you three copies of the
-same mesh while reporting success.
-
-These two skills are that method, written down. The CAD one carries the engineering:
-dimension authority, tolerance stacks, design for manufacture, and the habit of
-measuring the file you exported instead of trusting the code that wrote it. The
-orchestration one is the half I would not give up.
-
-Both started as private notes. They're here because they work.
+Most people never get there. They ask one agent one question and believe the answer.
+What I run instead is a pipeline: several agents working in parallel, each scoped to
+files the others cannot touch, with a gate at every stage where I open the artifact
+and check it myself. Agents are fast and confident, and they will hand you three
+copies of the same mesh while reporting success. The discipline is knowing that, and
+building for it.
 
 ## Notes
 
