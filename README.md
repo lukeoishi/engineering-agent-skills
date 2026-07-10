@@ -61,6 +61,9 @@ and check it myself. Agents are fast and confident, and they will hand you three
 copies of the same mesh while reporting success. The discipline is knowing that, and
 building for it.
 
+I expect this to become the default way engineering is done, and the advantage
+belongs to whoever masters it first.
+
 ## Notes
 
 - These steer an agent. They do not guarantee an outcome. Check the output.
