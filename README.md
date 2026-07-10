@@ -47,21 +47,28 @@ Single-skill bundles: `hardware-cad@engineering-agent-skills` / `agent-orchestra
 
 ## About
 
-I design and build hardware, and I run almost all of it through AI agents. Not one
-agent answering questions: a pipeline of them, working in parallel, gated so nothing
-reaches me unverified. Parametric CAD in code, measured reference geometry, headless
-render pipelines, coupons on the print bed. This repo is what that workflow taught me.
+I'm Luke Oishi. I finished school ranked first in my state in STEM, with perfect
+scores in four of my five STEM subjects, and I'm now reading Aeronautical
+Engineering at Imperial College London. Aerospace is where I want to end up.
 
-The CAD skill is the engineering half. Dimension authority, tolerance stacks, design
-for manufacture, and the habit of measuring the file you exported rather than trusting
-the code that wrote it.
+Engineering is the thing I care about. Agentic workflows are how I do it. I got into
+them early, and what struck me was that the obvious application, writing code
+faster, is the least interesting one. The leverage is in engineering. A part can go
+from a measured reference to a verified STEP file to a photoreal render inside an
+afternoon, but only if you drive the agents properly.
 
-The orchestration skill is the other half, and it is the one I would not give up.
-Agents are fast and confident and will happily hand you three copies of the same mesh
-while reporting success. Scope them, gate them, check the artifact. Everything in that
-file cost me hours before it cost me a paragraph.
+Most people don't. They ask one agent one question and believe the answer. What I
+run is a pipeline: several agents working in parallel, each scoped to files the
+others cannot touch, with a gate at every stage where I open the artifact and check
+it myself. Agents are fast and confident, and they will hand you three copies of the
+same mesh while reporting success.
 
-Both started as private notes. They are here because they work.
+These two skills are that method, written down. The CAD one carries the engineering:
+dimension authority, tolerance stacks, design for manufacture, and the habit of
+measuring the file you exported instead of trusting the code that wrote it. The
+orchestration one is the half I would not give up.
+
+Both started as private notes. They're here because they work.
 
 ## Notes
 
