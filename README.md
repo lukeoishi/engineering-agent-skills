@@ -38,13 +38,6 @@ or list what's available first with `npx skills list lukeoishi/engineering-agent
 | Claude Code | `.claude/skills/` (project) or `~/.claude/skills/` (global) |
 | others | see your agent's skills documentation |
 
-**Claude Code plugin marketplace** (optional, Claude Code only):
-```
-/plugin marketplace add lukeoishi/engineering-agent-skills
-/plugin install engineering-suite@engineering-agent-skills
-```
-Single-skill bundles: `hardware-cad@engineering-agent-skills` / `agent-orchestration@engineering-agent-skills`.
-
 ## About
 
 I'm Luke Oishi. I was ranked #1 in my state in STEM and I'm now studying Aeronautical
