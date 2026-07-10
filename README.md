@@ -1,14 +1,12 @@
 # Engineering Agent Skills
 
-Agent Skills for taking a physical part from concept → parametric CAD → verified
-exports → photoreal renders, and for coordinating the agents that do it. Every
-practice here was paid for by a concrete failure or near-miss in real use; none of
-it is theory.
+Agent Skills for engineering real parts: concept, parametric CAD, verified exports,
+photoreal renders, and the discipline to coordinate the agents doing the work.
+Everything here came out of shipping things, not from a blog post.
 
-**License: free for individuals and noncommercial use.** Companies and commercial
-use require a paid license — see [LICENSE.md](LICENSE.md) and
-[COMMERCIAL.md](COMMERCIAL.md). (PolyForm Noncommercial 1.0.0 — source-available,
-deliberately not OSI open source.)
+**Free for individuals and noncommercial use.** Commercial use needs a paid license.
+See [LICENSE.md](LICENSE.md) and [COMMERCIAL.md](COMMERCIAL.md) (PolyForm
+Noncommercial 1.0.0, source-available).
 
 ## The skills
 
@@ -21,17 +19,17 @@ deliberately not OSI open source.)
 
 These follow the **open Agent Skills standard** (a `SKILL.md` plus optional
 `references/`, `scripts/`, `assets/`), so they work unmodified in any agent that
-supports it — opencode, Codex CLI, Claude Code, Cursor, Gemini CLI, Copilot,
+supports it: opencode, Codex CLI, Claude Code, Cursor, Gemini CLI, Copilot,
 Windsurf, Goose, and 40+ others. Nothing here is tied to one vendor.
 
-**Any agent (recommended)** — installs to every AI tool you have at once:
+**Any agent (recommended).** Installs to every AI tool you have at once:
 ```
 npx skills add lukeoishi/engineering-agent-skills
 ```
 Target a specific tool with `--agent opencode` (or `codex`, `claude-code`, …),
 or list what's available first with `npx skills list lukeoishi/engineering-agent-skills`.
 
-**Manual** — copy a skill folder into wherever your agent looks for skills:
+**Manual.** Copy a skill folder into wherever your agent looks for skills:
 
 | Agent | Location |
 |---|---|
@@ -49,32 +47,25 @@ Single-skill bundles: `hardware-cad@engineering-agent-skills` / `agent-orchestra
 
 ## About
 
-I wrote these skills for my own engineering work — designing and dimensioning
-physical parts, driving them through CAD and rendering toolchains, prototyping them,
-and coordinating the AI agents that help me do it.
+I design and build hardware, and I run almost all of it through AI agents. Not one
+agent answering questions: a pipeline of them, working in parallel, gated so nothing
+reaches me unverified. Parametric CAD in code, measured reference geometry, headless
+render pipelines, coupons on the print bed. This repo is what that workflow taught me.
 
-They began as private working notes: the practices I found myself re-deriving on
-every project, the traps that cost me hours before I understood them, and the
-verification scripts I kept rewriting from scratch. Over time they became the thing
-I reach for whenever I start something physical — so they're published here in the
-hope they're useful to others doing the same.
+The CAD skill is the engineering half. Dimension authority, tolerance stacks, design
+for manufacture, and the habit of measuring the file you exported rather than trusting
+the code that wrote it.
 
-They are not theory. The failure catalogue in them — phantom duplicate bodies in a
-mesh, self-contradictory measurements, cameras rendering from beneath the floor
-plane, agents reporting success their own output contradicted, an enclosure
-specified too small to contain its own components — is a list of things that
-actually happened, each one paid for in time before it was understood.
+The orchestration skill is the other half, and it is the one I would not give up.
+Agents are fast and confident and will happily hand you three copies of the same mesh
+while reporting success. Scope them, gate them, check the artifact. Everything in that
+file cost me hours before it cost me a paragraph.
 
-— Luke Oishi
+Both started as private notes. They are here because they work.
 
-## Caveats, honestly
+## Notes
 
-- Test before you rely on it: skills steer an agent; they don't guarantee outcomes.
-- The Fusion 360 MCP material reflects Autodesk's 2026 behavior (license gating,
-  exposed tools) and may drift as Autodesk iterates.
-- `hardware-cad-pipeline`'s scripts need `python3` with `trimesh` + `numpy`.
-
-## Commercial use
-
-See [COMMERCIAL.md](COMMERCIAL.md) — licensing is handled case by case and is
-deliberately low-friction.
+- These steer an agent. They do not guarantee an outcome. Check the output.
+- The Fusion 360 MCP notes reflect Autodesk's 2026 behaviour and will drift.
+- The CAD scripts need `python3` with `trimesh` and `numpy`.
+- Commercial licensing is handled case by case: see [COMMERCIAL.md](COMMERCIAL.md).
